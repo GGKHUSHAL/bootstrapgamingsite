@@ -1,0 +1,11 @@
+@media screen and (min-width: 320px) and (max-width:720px) {
+
+
+    .hero-content {
+    text-align: center;
+  }
+
+  .hero-content p {
+    margin: auto;
+  }
+}

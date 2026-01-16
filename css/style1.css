@@ -1,0 +1,576 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none !important;
+    font-family: sans-serif !important;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+/* -------------------------------------------bannersection------------------------ */
+
+.gta-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+
+}
+
+.gta-title {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff !important;
+}
+
+.gta-meta {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 10px;
+    color: #fff !important;
+}
+
+.gta-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* ------------------------------------------cards------------------------ */
+
+.news-card {
+    background: #000;
+    border: 1px solid #1e1e1e;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    transition: .3s ease;
+}
+
+.news-card:hover {
+    border-color: #444;
+}
+
+.news-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.news-body {
+    padding: 20px;
+}
+
+.news-meta {
+    font-size: .85rem;
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+.news-meta span {
+    color: #fff;
+    font-weight: 500;
+}
+
+.news-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* -----------------------------about------------------------- */
+.subscribe-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.more-stories {
+    position: absolute;
+    top: 30px;
+    font-size: 1.05rem;
+    color: #fff;
+    text-decoration: none;
+    padding-bottom: 6px;
+    letter-spacing: 1px;
+}
+
+.more-stories::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: #f5b301;
+    transform: scaleX(0.4);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.more-stories:hover::after {
+    transform: scaleX(1);
+}
+
+.more-stories {
+    animation: glowPulse 2.5s infinite;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 0 transparent;
+    }
+
+    50% {
+        text-shadow: 0 0 10px rgba(245, 179, 1, 0.8);
+    }
+
+    100% {
+        text-shadow: 0 0 0 transparent;
+    }
+}
+
+
+.rockstar-logo {
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.subscribe-title {
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.subscribe-text {
+    max-width: 650px;
+    font-size: 1rem;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-bottom: 30px;
+}
+
+.subscribe-btn {
+    border: 1px solid #fff;
+    color: #fff;
+    background: transparent;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.subscribe-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* ------------------- Card Animations ------------------- */
+.news-item {
+    display: none;
+    will-change: transform, opacity;
+}
+
+.news-card {
+    cursor: pointer;
+}
+
+.news-card img {
+    transition: transform 0.6s ease;
+}
+
+.news-card:hover img {
+    transform: scale(1.08);
+}
+
+.fade-up {
+    animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Banner animation */
+.gta-section {
+    animation: bannerFade 1.2s ease;
+}
+
+@keyframes bannerFade {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Subscribe button */
+
+.subscribe-btn {
+    border: 2px solid #fff;
+    color: #fff;
+    background: transparent;
+    padding: 14px 36px;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.subscribe-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+    z-index: -1;
+}
+
+.subscribe-btn:hover::before {
+    transform: scaleX(1);
+}
+
+.subscribe-btn:hover {
+    color: #000;
+}
+
+.subscribe-btn {
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+}
+
+.subscribe-btn:hover {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+}
+
+/* ---------------- HELP SECTION ---------------- */
+
+.help-section {
+    height: 100vh;
+    background: url(/images/img/contactbg1.webp)no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+.help-title {
+    color: #fff;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 700;
+}
+
+.search-wrapper {
+    background: #fff;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 16px 22px;
+    max-width: 520px;
+    box-shadow: 0 12px 45px rgba(0, 0, 0, 0.5);
+    transition: 0.3s ease;
+}
+
+.search-wrapper:focus-within {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}
+
+.search-icon {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.search-wrapper input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+    margin-left: 12px;
+}
+
+/* -------- COMMON SOLUTIONS -------- */
+
+.common-solutions {
+    background: #000;
+    color: #fff;
+}
+
+.solutions-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.view-all {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.view-all:hover {
+    color: #f5b301;
+}
+
+/* Card */
+.solution-card {
+    background: linear-gradient(145deg, #1b1b1b, #111);
+    border-radius: 18px;
+    padding: 24px;
+    height: 100%;
+    cursor: pointer;
+    transition: 0.35s ease;
+    border: 1px solid #222;
+    position: relative;
+    overflow: hidden;
+}
+
+.solution-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.solution-card:hover::before {
+    opacity: 1;
+}
+
+.solution-card:hover {
+    transform: translateY(-8px);
+    border-color: #f5b301;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.solution-card.active {
+    background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+}
+
+.solution-card .icon {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    opacity: 0.9;
+}
+
+.solution-card h5 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.solution-card p {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin: 0;
+}
+
+.games-section {
+    padding: 30px 0;
+}
+
+.section-title {
+    color: #fff;
+    font-weight: 600;
+}
+
+.view-all {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.view-all:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.games-wrapper {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.games-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.games-wrapper::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+.game-card {
+    min-width: 170px;
+    height: 230px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.game-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.15);
+}
+
+
+.services-section {
+    background: #000;
+}
+
+.service-card {
+    background: #232323;
+    height: 120px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    background: #2f2f2f;
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .6);
+}
+
+.service-logo {
+    font-weight: 700;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.service-card h6 {
+    margin: 0;
+    font-weight: 500;
+}
+
+.service-card.gta {
+    background: #2a2a2a;
+}
+
+.service-card.gta h4 {
+    font-weight: 800;
+}
+
+.service-card.gta span {
+    color: #f5c542;
+}
+
+/* Support Card */
+.support-card {
+    background: linear-gradient(135deg, #1a1f30, #2b3352);
+    border-radius: 18px;
+    transition: .4s;
+}
+
+.support-card:hover {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .6);
+}
+
+.btn-support {
+    background: #c0295b;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: none;
+    transition: .4s;
+}
+
+.btn-support:hover {
+    background: #e63b72;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Section */
+.help-section1 {
+    min-height: 60vh;
+    background: radial-gradient(circle at top, #111 0%, #000 60%);
+}
+
+
+.help-title {
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+
+.help-text {
+    color: #cfcfcf;
+    font-size: 1.05rem;
+}
+
+.help-btn {
+    color: #fff;
+    border: 1.5px solid rgba(255, 255, 255, .5);
+    padding: 12px 34px;
+    border-radius: 40px;
+    background: transparent;
+    font-weight: 500;
+    transition: .4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.help-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .15), transparent);
+    transform: translateX(-100%);
+    transition: .5s;
+}
+
+.help-btn:hover::before {
+    transform: translateX(100%);
+}
+
+.help-btn:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 35px rgba(255, 255, 255, .25);
+}

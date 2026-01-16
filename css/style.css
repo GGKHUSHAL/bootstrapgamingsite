@@ -1,0 +1,495 @@
+*{
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+}
+body{
+  background:#0b0b0b;
+  color:white;
+  font-family:Arial;
+}
+
+/* NAVBAR */
+.topbar{
+  background:#141414;
+  padding:10px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+   transition: top 0.5s ease; 
+  z-index: 1050;
+}
+.navbar {
+    color: #8bd14a; /* default color */
+    transition: color 0.3s, transform 0.3s; /* smooth transition */
+    padding: 5px 10px;
+    background: transparent !important;
+}
+
+.navbar:hover {
+    color: yellowgreen; /* Bootstrap primary color */
+    transform: scale(1.1); /* thoda zoom effect */
+    color: #000;
+    /* padding: 0px 10px; */
+    
+    border-radius: 30px;
+    background-color: #8bd14a !important;
+}
+
+.buy-btn{
+  background:#8bd14a;
+  padding:6px 18px;
+  border-radius:5px;
+  border:none;
+}
+
+/* HERO SECTION */
+.hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+}
+
+.hero video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero .overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:90px;
+  font-weight:800;
+}
+
+.section-title-big{
+  font-size:70px;
+  letter-spacing:3px;
+  color:#444;
+}
+
+/* GAME CARD */
+.game-box{
+  background:#111;
+  border-radius:10px;
+  border:1px solid #333;
+  padding:20px;
+}
+
+/* LEFT MENU ICON */
+.menu-btn{
+  position:absolute;
+  top:25px;
+  right:25px;
+  background:#000;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:5px;
+}
+
+/* Neon Animated Background */
+
+
+/* Background Animation */
+
+
+/* Neon Text */
+.neon-text {
+  color: greenyellow;
+  
+}
+
+/* Highlight text in description */
+.gaming-desc .highlight {
+  color: greenyellow;
+  font-weight: bold;
+  text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+/* Footer Links */
+.footer-link {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+  position: relative;
+  display: inline-block;
+  margin: 5px 0;
+}
+
+.footer-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: yellowgreen;
+  transition: 0.3s;
+}
+
+.footer-link:hover::after {
+  width: 100%;
+}
+
+.footer-link:hover {
+  color: yellowgreen;
+  transform: translateY(-3px) scale(1.1);
+}
+
+/* Social Icons */
+.social-icon {
+  position: relative;
+  color: #fff;
+  display: inline-block;
+  transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+  cursor: pointer;
+  animation: pulse 2s infinite alternate;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% {transform: scale(1);}
+  50% {transform: scale(1.1);}
+  100% {transform: scale(1);}
+}
+
+/* Neon glow + rotate + scale on hover */
+.social-icon:hover {
+  color: yellowgreen;
+  transform: rotate(20deg) scale(1.6);
+  
+}
+
+/* Tooltip on hover */
+.social-icon::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  background: #ff00ff;
+  color: #000;
+  padding: 2px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.social-icon:hover::after {
+  transform: translateX(-50%) scale(1);
+}
+
+
+.gaming-desc {
+  line-height: 1.6;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Footer Bottom */
+footer .text-muted {
+  font-size: 0.85rem;
+}
+
+.scroll-left,
+.scroll-right{
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.7s ease; /* all include transform + opacity */
+}
+
+
+.scroll-left{
+  transform: translateX(-120px);
+}
+
+
+.scroll-right{
+  transform: translateX(120px);
+}
+
+
+.show{
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+.Fetures-hero {
+  background: url(/images/Image-1.jpg) no-repeat ;
+  background-size: cover;
+  width: 100%;                 
+  height: 100px; 
+  background-size: cover;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px #000;
+}
+
+/* Feature Cards */
+.feature-card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+       /* About-Section  */
+
+        /* NAVBAR */
+        .navbar {
+            background: #000;
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-size: 14px;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        /* SLIDER */
+        .carousel-item {
+            padding: 60px 0;
+        }
+
+        .slider-img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .slide-content h6 {
+            color: #aaa;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .slide-content h1 {
+            font-size: 42px;
+            font-weight: 700;
+        }
+
+        .btn-outline-light {
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+
+        /* INDICATORS */
+        .carousel-indicators [data-bs-target] {
+            width: 30px;
+            height: 6px;
+            border-radius: 10px;
+        }
+
+
+
+        /* ----------------SECTION-2------------ */
+        .games-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        /* CARD */
+        .game-card {
+            background: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-6px);
+            cursor: pointer;
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .game-body {
+            padding: 15px;
+        }
+
+        .game-title {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .game-price {
+            font-weight: 600;
+        }
+
+        .platform {
+            font-size: 12px;
+            color: #aaa;
+            margin-top: 5px;
+        }
+
+        /* CAROUSEL CONTROLS */
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 5%;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: invert(1);
+        }
+
+
+
+        /* SECTION */
+        .featured-section {
+            padding: 70px 0;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .section-header h2 {
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .view-all {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .view-all:hover {
+            text-decoration: underline;
+        }
+
+        /* CARD */
+        .article-card {
+            background: #1c1c1c;
+            border-radius: 14px;
+            padding: 24px;
+            height: 100%;
+            transition: 0.3s ease;
+        }
+
+        .article-card:hover {
+            background: #232323;
+            transform: translateY(-4px);
+        }
+
+        /* META */
+        .article-meta {
+            color: #aaa;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .article-meta span {
+            margin-right: 8px;
+        }
+
+        /* TITLE */
+        .article-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        /* DESCRIPTION */
+        .article-desc {
+            color: #cfcfcf;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+
+        /* RESPONSIVE HEIGHT */
+        @media(max-width:768px) {
+            .game-card img {
+                height: 220px;
+            }
+
+            .slide-content h1 {
+                font-size: 28px;
+            }
+
+            .section-header h2 {
+                font-size: 24px;
+            }
+        }
+
+/* Yeh sab upar jo maine diya */
+.article-card {
+  background: #111;
+  color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.article-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: #8bd14a;
+  z-index: 0;
+  transition: left 0.5s ease;
+}
+
+.article-card:hover::before {
+  left: 0;
+}
+
+.article-card > * {
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.article-card:hover > * {
+  color: #000;
+}
+

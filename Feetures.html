@@ -1,0 +1,149 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Features</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style1.css">
+
+
+</head>
+<body>
+    <div class="modal fade" id="subscriptionModal2" tabindex="-1" aria-labelledby="subscriptionModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white p-3">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="subscriptionModalLabel">Subscribe to WarZoneX</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Stay updated with the latest news and tournaments!</p>
+        <form id="subscribeForm2">
+          <div class="mb-3">
+            <label for="nameInput" class="form-label">Name</label>
+            <input type="text" class="form-control" id="nameInput" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="emailInput" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="emailInput" placeholder="Enter your email" required>
+          </div>
+          <button type="submit" class="btn btn-success w-100">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="topbar d-flex justify-content-between align-items-center p-3 fixed-top bg-dark text-white">
+  <h4>War<span style="color:#8bd14a">ZoneX</span></h4>
+  
+  <!-- Hamburger / Offcanvas Toggle -->
+  <button class="btn btn-success d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+    <i class="bi bi-list fs-3"></i>
+  </button>
+
+  <!-- Desktop Links -->
+  <div class="d-none d-lg-flex gap-3 justify-content-center align-items-center">
+    <a href="Project.html" class="text-decoration-none text-white">Home</a>
+    <a href="about.html" class="text-decoration-none text-white">About</a>
+    <a href="newswire.html" class="text-decoration-none text-white">Newswire</a>
+    <a href="Download.html" class="text-decoration-none text-white">Games</a>
+    <a href="contact.html" class="text-decoration-none text-white">Contact</a>
+    <button class="btn btn-success ms-3" data-bs-toggle="modal" data-bs-target="#subscriptionModal">Subscribe</button>
+  </div>
+</div>
+
+<section class="Fetures-hero mb-5 mt-4">
+  <div class="text-center">
+    <h1>GHOST Town Features</h1>
+    <p class="lead">Experience the ultimate adventure in TakaToro City</p>
+    <button class="btn btn-danger btn-lg">Buy Now</button>
+  </div>
+</section>
+
+
+<section class="container py-5">
+  <div class="row g-4">
+    <div class="col-md-4 ">
+      <div class="feature-card text-center">
+        <img src="images/Ghost-Town-Museum-1200x675.jpg" class="img-fluid rounded mb-3" alt="Feature 1">
+        <h4>Immersive Graphics</h4>
+        <p>Stunning visuals that bring TakaToro City to life.</p>
+      </div>
+    </div>
+    <div class="col-md-4 ">
+      <div class="feature-card text-center">
+        <img src="images/ghost-town.webp" class="img-fluid rounded mb-3" alt="Feature 2">
+        <h4>Action-Packed Gameplay</h4>
+        <p>Engage in thrilling missions and intense battles.</p>
+      </div>
+    </div>
+    <div class="col-md-4 ">
+      <div class="feature-card text-center">
+        <img src="images/images.jpeg " class="img-fluid rounded mb-3 h-100 w-100" alt="Feature 3">
+        <h4>Customizable Characters</h4>
+        <p>Create your own hero and make unique choices.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class=" text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="col-md-5 mb-4">
+        <h2 class="fw-bold neon-text">GameZone</h2>
+        <p class="gaming-desc">
+          Welcome to <span class="highlight">GameZone</span> – the ultimate arena for <span class="highlight">hardcore gamers</span>!  
+          Discover the latest <span class="highlight">action games</span>, join epic <span class="highlight">tournaments</span>, and dominate the <span class="highlight">leaderboards</span>.  
+          Level up, connect globally, and experience gaming like never before.  
+          <span class="highlight">Your next victory starts here!</span>
+        </p>
+      </div>
+
+      
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold neon-text">Quick Links</h5>
+        <ul class="list-unstyled mt-3">
+          <li><a href="#" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">Games</a></li>
+          <li><a href="#" class="footer-link">Tournaments</a></li>
+          <li><a href="#" class="footer-link">Leaderboard</a></li>
+          <li><a href="#" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold neon-text">Follow Us</h5>
+        <p class="text-muted">Stay connected and never miss an update!</p>
+        <div class="d-flex gap-3 mt-2">
+          <a href="#" class="social-icon" data-tooltip="Facebook"><i class="bi bi-facebook fs-3"></i></a>
+          <a href="#" class="social-icon" data-tooltip="Instagram"><i class="bi bi-instagram fs-3"></i></a>
+          <a href="#" class="social-icon" data-tooltip="YouTube"><i class="bi bi-youtube fs-3"></i></a>
+          <a href="#" class="social-icon" data-tooltip="Discord"><i class="bi bi-discord fs-3"></i></a>
+          <a href="#" class="social-icon" data-tooltip="Twitter"><i class="bi bi-twitter fs-3"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="text-center mt-4 text-muted">
+      &copy; 2026 <span class="neon-text">GameZone</span>. All rights reserved. Designed for <span class="highlight">hardcore gamers</span>.
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</html> 
